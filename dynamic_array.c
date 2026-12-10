@@ -5,5 +5,9 @@ int main(){
     int size;
     int cap=4;
     int new;
+    
+    
 
+    push();
+        
 }
