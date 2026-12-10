@@ -20,7 +20,7 @@ int push(stack *a, int n){
         return 1;
     }
     else if(a->cap==a->size){
-        stack *temp=realloc(a, a->cap*2);  
+        stack *temp=realloc(a->pt, a->cap*2*sizeof(int));  
         if(temp){
             a->cap*=2;
             a->pt=temp->pt;
