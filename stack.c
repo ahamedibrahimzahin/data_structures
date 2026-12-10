@@ -57,6 +57,11 @@ int print(stack *a){
     printf("\n");
 }
 
+void free_stack(stack *a){
+    free(a->pt);
+    free(a);
+}
+
 int main(){
     
     init_stack(idk);
@@ -73,4 +78,6 @@ int main(){
     pop(idk);
 
     print(idk);
+
+    free_stack(idk);
 }
