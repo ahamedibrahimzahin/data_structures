@@ -3,8 +3,8 @@
 
 typedef struct node{
     int n;
-    struct node *right;
     struct node *left;
+    struct node *right;
 }node;
 
 int main(){

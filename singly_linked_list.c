@@ -1,7 +1,7 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-#define init_linked_list(i) singly_linked_list *z=malloc(sizeof(singly_linked_list));z->head=NULL;z->tail=NULL;
+#define init_linked_list(z) singly_linked_list *(z)=malloc(sizeof(singly_linked_list));z->head=NULL;z->tail=NULL;
 
 typedef struct node{
     int n;
