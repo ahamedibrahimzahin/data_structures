@@ -1,18 +1,18 @@
-dynamic array
-Singly linked list
 Doubly linked list
 Circular linked list
-Stack  <33
-Queue
-Circular queue
 Deque
+
 Binary tree
-Binary search tree
-Heap (min/max)
-Priority queue
-Hash table
-Graph (adjacency list and matrix)
+Graph representation (adjacency matrix and list)
+Heap and priority queue
+Hash table (in the CSE 138 lab, the CSE 137 objectives and CSE 237)
 Disjoint set (union-find)
-Trie
+Ternary tree and ternary search tree
+Binary Indexed Tree (Fenwick)
+Segment tree with RMQ
 AVL tree
-Segment tree
+Optimal search tree
+Suffix array
+B-tree (in the CSE 138 lab only)
+Fibonacci heap
+Suffix tree
