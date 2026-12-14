@@ -66,24 +66,32 @@ int main(){
     int edge_list[te][2];
     int ad_mat[tv][tv];
     
-    for (int i = 0; i < te; i++){
-        scanf("%d %d", &edge_list[i][0], &edge_list[i][1]);
-        ad_mat[edge_list[i][0]][edge_list[i][1]]=1;
-        ad_mat[edge_list[i][1]][edge_list[i][0]]=1;
-    }
-    
     for (int i = 0; i < tv; i++){
         for (int j = 0; j < tv; j++){
             ad_mat[i][j]=0;
         }
     }
 
+    for (int i = 0; i < te; i++){
+        scanf("%d %d", &edge_list[i][0], &edge_list[i][1]);
+        ad_mat[edge_list[i][0]][edge_list[i][1]]=1;
+        ad_mat[edge_list[i][1]][edge_list[i][0]]=1;
+    }
+    
+    
+    printf("\n    ");
+    for (int i = 0; i < tv; i++)printf("%d ", i);
+    printf("\n    ");
+    for (int i = 0; i < tv; i++)printf("- ");
+    printf("\n");
     for (int i = 0; i < tv; i++){
+        printf("%d | ", i);
         for (int j = 0; j < tv; j++){
             printf("%d ", ad_mat[i][j]);
         }
         printf("\n");
     }
+    printf("\n");
 
     graph *G=malloc(sizeof(graph));
     G->tv=tv;

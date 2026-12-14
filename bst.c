@@ -46,11 +46,7 @@ void delete_node(node **a){
     return;
 }
 //1-2-3-4-5
-    //      5
-    //     / 
-    //    3   7
-    //   /\   /
-    //  2  4  6 8 
+
 void delete(node **a, int n){
     if(!*a)return;
     
@@ -63,6 +59,11 @@ void delete(node **a, int n){
         else if((*a)->left &&  (*a)->right){
             node *temp=*a;
             temp=temp->right;
+            if(!temp->left){
+                temp->left=(*a)->left;
+                delete_node(a);
+                return;
+            }
             while (temp->left->left)
             {
                 temp=temp->left;
@@ -70,21 +71,27 @@ void delete(node **a, int n){
             (*a)->n=temp->left->n;
             delete_node(&(temp->left));
             return;
-        }   
-
+        }
+    //      5
+    //     / 
+    //    3   7
+    //   /\   /
+    //  2  4  6 8 
         else{
             if((*a)->left){
+                node *temp=(*a)->left;
                 (*a)->n=(*a)->left->n;
                 (*a)->left=(*a)->left->left;
                 (*a)->right=(*a)->left->right;
-                delete_node(&(*a)->left);
+                delete_node(&temp);
                 return;
             }
             else{
+                node *temp=(*a)->right;
                 (*a)->n=(*a)->right->n;
                 (*a)->left=(*a)->right->left;
                 (*a)->right=(*a)->right->right;
-                delete_node(&(*a)->right);
+                delete_node(&temp);
                 return;
             }
         }

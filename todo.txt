@@ -3,7 +3,6 @@ Circular linked list
 Deque
 
 Binary tree
-Graph representation (adjacency matrix and list)
 Heap and priority queue
 Hash table (in the CSE 138 lab, the CSE 137 objectives and CSE 237)
 Disjoint set (union-find)
