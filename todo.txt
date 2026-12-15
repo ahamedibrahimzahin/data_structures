@@ -2,14 +2,12 @@ Doubly linked list
 Circular linked list
 Deque
 
-Binary tree
 Heap and priority queue
 Hash table (in the CSE 138 lab, the CSE 137 objectives and CSE 237)
 Disjoint set (union-find)
 Ternary tree and ternary search tree
 Binary Indexed Tree (Fenwick)
 Segment tree with RMQ
-AVL tree
 Optimal search tree
 Suffix array
 B-tree (in the CSE 138 lab only)

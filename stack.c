@@ -10,6 +10,9 @@ typedef struct{
     int size;
 }stack;
 
+int top(stack *a){
+    printf("%d\n", a->pt[a->size-1]);
+}
 
 int push(stack *a, int n){
     if(a->cap==0){
@@ -78,6 +81,8 @@ int main(){
     pop(idk);
 
     print(idk);
+
+    top(idk);
 
     free_stack(idk);
 }

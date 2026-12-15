@@ -20,11 +20,20 @@ node *creat_node(int n){
     return new;
 }
 
+void rotate(node *a, int side){}
+
 void calculate(node *a){
     if(a->left)a->height=a->left->n;
     if(a->right && a->right->height>a->height)a->height=a->right->n;
     a->height_diff=a->left->height - a->right->height;
-    if(a->height_diff)
+    if(a->height_diff>1){
+        if(a->right->height_diff<0)rotate(a, 0);
+        rotate(a, 1);
+    }
+    if(a->height_diff<-1){
+        if(a->right->height_diff>0)rotate(a, 1);
+        rotate(a, 0);
+    }
     return;
 }
 
