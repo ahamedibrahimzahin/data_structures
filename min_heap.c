@@ -1,4 +1,3 @@
-//just a typical int stack
 
 #include<stdio.h>
 #include<stdlib.h>
