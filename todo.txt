@@ -2,7 +2,6 @@ Doubly linked list
 Circular linked list
 Deque
 
-Hash table (in the CSE 138 lab, the CSE 137 objectives and CSE 237)
 Ternary tree and ternary search tree
 Binary Indexed Tree (Fenwick)
 Segment tree with RMQ
